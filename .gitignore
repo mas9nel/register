@@ -1,0 +1,16 @@
+# Только самые необходимые исключения
+__pycache__/
+*.pyc
+venv/
+env/
+.DS_Store
+Thumbs.db
+
+# Папки
+dumps/
+data/
+!data/.gitkeep
+
+# Временные файлы IDE
+.vscode/
+.idea/
